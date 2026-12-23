@@ -6,7 +6,7 @@
       "version": "22"
     },
     "ghcr.io/devcontainers/features/ruby:1": {
-      "version": "3.3.5"
+      "version": "3.3.14"
     }
   },
   "forwardPorts": [
